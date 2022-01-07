@@ -8,3 +8,5 @@
 ✏️ [1주차 작업관련 참고자료](https://github.com/yeanjae0312/frontend-mission/wiki/1%EC%A3%BC%EC%B0%A8-%EC%9E%91%EC%97%85%EA%B4%80%EB%A0%A8-%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)
 
 ***
+
+🌻 **2주차 daily** <br>
