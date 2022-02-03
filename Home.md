@@ -30,4 +30,4 @@
 🌻 **4주차 daily** <br>
 | 4week          | day1 | day2 | day3 | day4 | day5 
 |----------------|---------------|---------------|---------------|---------------|---------------|
-|  | - 미션파악 및 참고자료 공부<br>- router 추가<br>- ItemList : axios를 이용해 API 연동 | -ItemInfo : axios를 이용해 API 연동  |  |  |  |
+|  | - 미션파악 및 참고자료 공부<br>- Item컴포에 router 추가<br>- ItemList : axios를 이용해 API 연동 | -ItemInfo : axios를 이용해 API 연동<br>- TC 수정<br>- Item컴포 리팩토링  |  |  |  |
