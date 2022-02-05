@@ -33,3 +33,6 @@
 |  | - 미션파악 및 참고자료 공부<br>- Item컴포에 router 추가<br>- ItemList : axios를 이용해 API 연동 | -ItemInfo : axios를 이용해 API 연동<br>- Item TC 리팩토링<br>- Item컴포 리팩토링  | - 내비게이션 메뉴 API 연동<br>- Item TC 리팩토링 | - 내비게이션 라우터 TC 추가<br>- Item TC 리팩토링<br>- 발표영상 제작<br>- 과제 제출 |  |
 
 ✏️ [4주차 작업관련 참고자료](https://github.com/yeanjae0312/frontend-mission/wiki/4%EC%A3%BC%EC%B0%A8-%EC%9E%91%EC%97%85%EA%B4%80%EB%A0%A8-%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)
+
+***
+
